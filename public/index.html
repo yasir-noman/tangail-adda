@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#f7f9fc" />
+  <meta name="description" content="Tangail Adda — অচেনা মানুষের সঙ্গে নতুন গল্প শুরু করো।" />
+  <title>Tangail Adda — অচেনা মানুষ, নতুন গল্প</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-mark">TA</span><span>Tangail <b>Adda</b></span></a>
+    <span class="top-note"><i></i> বাংলাদেশের আড্ডা</span>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="sparkle">✦</span> নতুন মানুষের সঙ্গে পরিচিত হও</div>
+        <h1>অচেনা মানুষ,<br><em>নতুন গল্প।</em></h1>
+        <p>কথা শুরু করতে পরিচয় লাগে না। দেশের যেকোনো প্রান্তের একজন অপরিচিত মানুষের সঙ্গে শুরু হোক তোমার নতুন আড্ডা।</p>
+        <div class="hero-actions">
+          <button class="primary-btn" id="startBtn">আড্ডা শুরু করো <span>↗</span></button>
+          <span class="micro-copy">ফ্রি · কোনো অ্যাকাউন্ট লাগবে না</span>
+        </div>
+        <div class="trust-row"><span>●</span> ব্যক্তিগত তথ্য ছাড়াই শুরু করো</div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
+        <div class="chat-card card-back"><span class="bubble-dot"></span><span>কেমন আছো?</span></div>
+        <div class="chat-card card-front"><div class="avatar">অ</div><div><b>একজন নতুন বন্ধু</b><small>তোমার সঙ্গে কথা বলতে চায়</small></div><span class="online-dot"></span></div>
+        <div class="floating-note">একটা হ্যালো দিয়েই শুরু! 👋</div>
+        <div class="art-circle">আড্ডা</div>
+      </div>
+    </section>
+
+    <section class="chat-section" id="chatSection">
+      <div class="section-heading"><span class="eyebrow">YOUR CHAT SPACE</span><h2>তোমার আড্ডার জায়গা</h2><p>Start চাপো, আমরা তোমার জন্য একজন Stranger খুঁজে দেব।</p></div>
+      <div class="chat-shell">
+        <div class="chat-head">
+          <div class="stranger-info"><div class="avatar small" id="strangerAvatar">?</div><div><b id="chatTitle">এখনো কাউকে পাওয়া যায়নি</b><small id="chatStatus">আড্ডা শুরু করতে নিচের বাটনে চাপো</small></div></div>
+          <span class="secure-label">● Anonymous</span>
+        </div>
+        <div class="messages" id="messages">
+          <div class="welcome-message"><div class="welcome-icon">☁</div><b>নতুন গল্পের অপেক্ষায়...</b><p>একজন অপরিচিত মানুষের সঙ্গে কথা বলতে প্রস্তুত?</p></div>
+        </div>
+        <div class="chat-controls">
+          <form id="messageForm" class="message-form">
+            <input id="messageInput" type="text" maxlength="1000" placeholder="প্রথমে একজন Stranger-এর সঙ্গে Connect হও..." autocomplete="off" disabled />
+            <button type="submit" id="sendBtn" disabled aria-label="Send message">➤</button>
+          </form>
+          <div class="action-row"><button class="secondary-btn" id="nextBtn" disabled>↻ Next Stranger</button><button class="end-btn" id="endBtn" disabled>End Chat</button><button class="report-btn" id="reportBtn" disabled>Report</button></div>
+        </div>
+      </div>
+      <p class="privacy-note">সতর্কতা: অপরিচিত কাউকে নিজের পাসওয়ার্ড, OTP, ঠিকানা বা আর্থিক তথ্য দেবে না।</p>
+    </section>
+
+    <section class="how-section">
+      <div class="section-heading"><span class="eyebrow">SIMPLE & EASY</span><h2>যেভাবে কাজ করে</h2></div>
+      <div class="steps">
+        <article><span class="step-number">01</span><div class="step-icon">⌁</div><h3>Start করো</h3><p>কোনো অ্যাকাউন্ট ছাড়াই আড্ডা শুরু করো।</p></article>
+        <article><span class="step-number">02</span><div class="step-icon">◎</div><h3>Connect হও</h3><p>সিস্টেম তোমাকে অপেক্ষমাণ একজনের সঙ্গে Match করবে।</p></article>
+        <article><span class="step-number">03</span><div class="step-icon">✉</div><h3>গল্প শুরু করো</h3><p>ভালো না লাগলে Next চাপো, নতুন কারও সঙ্গে কথা বলো।</p></article>
+      </div>
+    </section>
+  </main>
+
+  <footer><a class="brand footer-brand" href="#"><span class="brand-mark">TA</span><span>Tangail <b>Adda</b></span></a><span>অচেনা মানুষ, নতুন গল্প।</span><span>© 2026 Tangail Adda · MVP</span></footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
